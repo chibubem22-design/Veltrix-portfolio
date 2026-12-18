@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="VELTRIX STUDIO — We create digital experiences. Premium web design, frontend development, and interactive digital products.">
+  <title>VELTRIX STUDIO — We Create Digital Experiences</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Syne:wght@500;600;700;800&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <meta property="og:image" content="https://bolt.new/static/og_default.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://bolt.new/static/og_default.png">
+</head>
+
+<body>
+
+  <!-- Loading screen -->
+  <div class="loader">
+    <div class="loader-monogram">
+      <svg viewBox="0 0 64 64" fill="none">
+        <path d="M12 14 L32 52 L52 14" stroke="#e8eaed" stroke-width="3" stroke-linecap="square"
+          stroke-linejoin="miter" />
+      </svg>
+    </div>
+    <div class="loader-text">Veltrix Studio</div>
+  </div>
+
+  <!-- Scroll progress -->
+  <div class="scroll-progress"></div>
+
+  <!-- Noise overlay -->
+  <div class="noise-overlay"></div>
+
+  <!-- Navigation -->
+  <nav class="nav">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo" aria-label="Veltrix Studio Home">
+        <span class="monogram">
+          <svg viewBox="0 0 64 64" fill="none">
+            <path d="M12 14 L32 52 L52 14" stroke="#e8eaed" stroke-width="4" stroke-linecap="square"
+              stroke-linejoin="miter" />
+          </svg>
+        </span>
+        <span class="brand-name">VELTRIX<span>&nbsp;STUDIO</span></span>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="about.html" class="nav-link">About</a></li>
+        <li><a href="projects.html" class="nav-link">Projects</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+
+      <a href="contact.html" class="nav-cta">
+        <span>Start a Project</span>
+        <i class="fa-solid fa-arrow-right"></i>
+      </a>
+
+      <button class="nav-toggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile menu -->
+  <div class="mobile-menu">
+    <a href="index.html" class="active">Home</a>
+    <a href="about.html">About</a>
+    <a href="projects.html">Projects</a>
+    <a href="contact.html">Contact</a>
+    <a href="contact.html" class="nav-cta-mobile">Start a Project</a>
+  </div>
+
+  <main class="page-transition">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <div class="hero-bg">
+        <div class="grid-pattern"></div>
+        <div class="glow glow-blue"></div>
+        <div class="glow glow-blue glow-2"></div>
+      </div>
+
+      <div class="container">
+        <div class="hero-inner">
+
+          <div class="hero-content">
+            <span class="eyebrow hero-anim hero-anim-1">Digital Craft Agency</span>
+            <h1 class="hero-title hero-anim hero-anim-2">
+              We don't just build websites.<br>
+              <span class="accent">We create</span><br>
+              <span class="blue-line">digital experiences.</span>
+            </h1>
+            <p class="hero-sub hero-anim hero-anim-3">
+              From ambitious ideas to exceptional digital products, Veltrix Studio
+              transforms businesses through thoughtful design, intelligent development,
+              and powerful digital experiences.
+            </p>
+            <div class="hero-actions hero-anim hero-anim-4">
+              <a href="projects.html" class="btn btn-primary">
+                <span>Explore Our Work</span>
+                <i class="fa-solid fa-arrow-right"></i>
+              </a>
+              <a href="contact.html" class="btn btn-outline">
+                <span>Start a Project</span>
+                <i class="fa-solid fa-paper-plane"></i>
+              </a>
+            </div>
+
+            <div class="hero-meta hero-anim hero-anim-5">
+              <div class="hero-meta-item">
+                <span class="num">04</span>
+                <span class="label">Showcase Projects</span>
+              </div>
+              <div class="hero-meta-item">
+                <span class="num">06</span>
+                <span class="label">Core Services</span>
+              </div>
+              <div class="hero-meta-item">
+                <span class="num">05</span>
+                <span class="label">Step Process</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-visual hero-anim hero-anim-4">
+            <img class="hero-visual-img"
+              src="https://images.pexels.com/photos/29450016/pexels-photo-29450016.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
+              alt="Abstract 3D digital composition representing premium digital design">
+            <div class="hero-visual-overlay">
+              <span class="hero-visual-tag">
+                <span class="dot"></span>
+                Studio Composition
+              </span>
+              <div class="hero-visual-info">
+                <div>
+                  <div class="label">Discipline</div>
+                  <div class="value">Digital Design</div>
+                </div>
+                <div style="text-align:right">
+                  <div class="label">Status</div>
+                  <div class="value">Available</div>
+                </div>
+              </div>
+            </div>
+            <div class="hero-visual-frame"></div>
+          </div>
+
+        </div>
+      </div>
+
+      <div class="hero-scroll">
+        <span>Scroll</span>
+        <div class="line"></div>
+      </div>
+    </section>
+
+    <!-- ============ FEATURED PROJECTS ============ -->
+    <section class="section bg-charcoal">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Selected Work</span>
+          <h2>Featured Projects</h2>
+          <p>A curated selection of digital products crafted with intention — where design precision meets technical
+            execution.</p>
+        </div>
+
+        <div class="featured-projects">
+
+          <!-- Project 1 -->
+          <div class="project-row reveal">
+            <div class="project-visual">
+              <img
+                src="https://images.pexels.com/photos/326514/pexels-photo-326514.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
+                alt="Nova Tech project preview">
+              <span class="project-index">01 / 02</span>
+              <div class="corner-frame tl"></div>
+              <div class="corner-frame br"></div>
+            </div>
+            <div class="project-info">
+              <span class="category">Technology</span>
+              <h3>NOVA TECH</h3>
+              <p class="desc">A modern technology-focused website built to communicate innovation and technical
+                expertise through clean structure, motion, and performance-first design.</p>
+              <div class="project-tech">
+                <span class="tech-tag">HTML5</span>
+                <span class="tech-tag">CSS3</span>
+                <span class="tech-tag">JavaScript</span>
+                <span class="tech-tag">Tailwind CSS</span>
+              </div>
+              <div class="project-actions">
+                <a href="projects.html" class="btn btn-primary">
+                  <span>View Project</span>
+                  <i class="fa-solid fa-arrow-right"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 2 -->
+          <div class="project-row reverse reveal">
+            <div class="project-visual">
+              <img
+                src="https://images.pexels.com/photos/34723813/pexels-photo-34723813.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
+                alt="Golden Spoon project preview">
+              <span class="project-index">02 / 02</span>
+              <div class="corner-frame tl"></div>
+              <div class="corner-frame br"></div>
+            </div>
+            <div class="project-info">
+              <span class="category">Restaurant</span>
+              <h3>GOLDEN SPOON</h3>
+              <p class="desc">A sophisticated restaurant website designed to convey culinary elegance — atmospheric
+                visuals, an intuitive menu presentation, and a seamless reservation flow.</p>
+              <div class="project-tech">
+                <span class="tech-tag">HTML5</span>
+                <span class="tech-tag">CSS3</span>
+                <span class="tech-tag">JavaScript</span>
+              </div>
+              <div class="project-actions">
+                <a href="projects.html" class="btn btn-primary">
+                  <span>View Project</span>
+                  <i class="fa-solid fa-arrow-right"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="text-center reveal" style="margin-top:var(--sp-12)">
+          <a href="projects.html" class="btn btn-outline btn-lg">
+            <span>View All Projects</span>
+            <i class="fa-solid fa-arrow-right"></i>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SERVICES ============ -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">What We Do</span>
+          <h2>Services</h2>
+          <p>Every project is approached as a complete digital product — from first concept to final pixel.</p>
+        </div>
+
+        <div class="services-grid reveal">
+          <div class="service-card">
+            <span class="num">01</span>
+            <div class="service-icon"><i class="fa-solid fa-pen-ruler"></i></div>
+            <h4>Website Design</h4>
+            <p>Strategic, visually considered designs that translate brand identity into clear, engaging interfaces with
+              purposeful layout and hierarchy.</p>
+          </div>
+          <div class="service-card">
+            <span class="num">02</span>
+            <div class="service-icon"><i class="fa-solid fa-code"></i></div>
+            <h4>Frontend Development</h4>
+            <p>Clean, semantic, and maintainable code that brings designs to life with precision, performance, and
+              attention to every interaction.</p>
+          </div>
+          <div class="service-card">
+            <span class="num">03</span>
+            <div class="service-icon"><i class="fa-solid fa-mobile-screen"></i></div>
+            <h4>Responsive Web Development</h4>
+            <p>Fluid layouts that adapt seamlessly across every device — mobile, tablet, and desktop — without
+              compromising the experience.</p>
+          </div>
+          <div class="service-card">
+            <span class="num">04</span>
+            <div class="service-icon"><i class="fa-solid fa-cart-shopping"></i></div>
+            <h4>E-commerce Development</h4>
+            <p>Online stores designed for browsing ease and checkout clarity, with product systems that scale alongside
+              your catalogue.</p>
+          </div>
+          <div class="service-card">
+            <span class="num">05</span>
+            <div class="service-icon"><i class="fa-solid fa-arrows-rotate"></i></div>
+            <h4>Website Redesign</h4>
+            <p>Thoughtful rebuilds of existing websites — preserving what works while elevating design, structure, and
+              performance.</p>
+          </div>
+          <div class="service-card">
+            <span class="num">06</span>
+            <div class="service-icon"><i class="fa-solid fa-wand-magic-sparkles"></i></div>
+            <h4>Interactive Web Experiences</h4>
+            <p>Motion, micro-interactions, and dynamic visual elements that make a website feel alive without
+              overwhelming its purpose.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ WHY VELTRIX ============ -->
+    <section class="section bg-graphite">
+      <div class="container">
+        <div class="section-header center reveal">
+          <span class="eyebrow center">Our Approach</span>
+          <h2>Why Veltrix Studio</h2>
+          <p>Digital craftsmanship is about the discipline behind every decision — not just how something looks, but how
+            it works.</p>
+        </div>
+
+        <div class="why-grid reveal">
+          <div class="why-card">
+            <div class="icon"><i class="fa-solid fa-compass-drafting"></i></div>
+            <h4>Design Excellence</h4>
+            <p>Every layout is composed with intention — hierarchy, spacing, and typography working in concert.</p>
+          </div>
+          <div class="why-card">
+            <div class="icon"><i class="fa-solid fa-display"></i></div>
+            <h4>Responsive Development</h4>
+            <p>Experiences that hold their quality from the smallest screen to the largest display.</p>
+          </div>
+          <div class="why-card">
+            <div class="icon"><i class="fa-solid fa-user"></i></div>
+            <h4>User-Focused</h4>
+            <p>Design decisions rooted in how real people navigate, read, and interact with a site.</p>
+          </div>
+          <div class="why-card">
+            <div class="icon"><i class="fa-solid fa-microchip"></i></div>
+            <h4>Modern Technologies</h4>
+            <p>Built with current, well-supported tools that keep projects fast and maintainable.</p>
+          </div>
+          <div class="why-card">
+            <div class="icon"><i class="fa-solid fa-magnifying-glass"></i></div>
+            <h4>Attention to Detail</h4>
+            <p>The difference between good and exceptional lives in the details most people never notice.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROCESS ============ -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header center reveal">
+          <span class="eyebrow center">How We Work</span>
+          <h2>Our Process</h2>
+          <p>A structured, transparent path from initial conversation to launched product.</p>
+        </div>
+
+        <div class="process-timeline reveal">
+          <div class="process-step">
+            <div class="dot">01</div>
+            <div class="text">
+              <h4>Discovery</h4>
+              <p>Understanding goals, audience, and the problem worth solving.</p>
+            </div>
+          </div>
+          <div class="process-step">
+            <div class="dot">02</div>
+            <div class="text">
+              <h4>Strategy</h4>
+              <p>Defining structure, scope, and the direction of the experience.</p>
+            </div>
+          </div>
+          <div class="process-step">
+            <div class="dot">03</div>
+            <div class="text">
+              <h4>Design</h4>
+              <p>Crafting the visual language, layout, and interaction details.</p>
+            </div>
+          </div>
+          <div class="process-step">
+            <div class="dot">04</div>
+            <div class="text">
+              <h4>Development</h4>
+              <p>Building with clean, performant, and maintainable code.</p>
+            </div>
+          </div>
+          <div class="process-step">
+            <div class="dot">05</div>
+            <div class="text">
+              <h4>Launch</h4>
+              <p>Testing, refining, and releasing the final product.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CTA ============ -->
+    <section class="cta-section bg-charcoal">
+      <div class="grid-pattern"></div>
+      <div class="glow glow-blue" style="top:30%;left:50%;transform:translateX(-50%)"></div>
+      <div class="container">
+        <div class="cta-inner reveal">
+          <span class="eyebrow center">Let's Build Something</span>
+          <h2>Have a project<br>in mind?</h2>
+          <p>Tell us what you're envisioning. We'll help you shape it into a digital experience worth visiting.</p>
+          <div class="cta-actions">
+            <a href="contact.html" class="btn btn-primary btn-lg">
+              <span>Start a Project</span>
+              <i class="fa-solid fa-arrow-right"></i>
+            </a>
+            <a href="projects.html" class="btn btn-outline btn-lg">
+              <span>View Our Work</span>
+              <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="nav-logo">
+            <span class="monogram">
+              <svg viewBox="0 0 64 64" fill="none">
+                <path d="M12 14 L32 52 L52 14" stroke="#e8eaed" stroke-width="4" stroke-linecap="square"
+                  stroke-linejoin="miter" />
+              </svg>
+            </span>
+            <span class="brand-name">VELTRIX<span>&nbsp;STUDIO</span></span>
+          </a>
+          <p>A digital craft studio designing and building exceptional web experiences — from ambitious ideas to
+            polished products.</p>
+          <div class="footer-social">
+            <a target="_blank" href="https://www.linkedin.com/in/chidubem-u-52049644b" aria-label="LinkedIn"><i
+                class="fa-brands fa-linkedin"></i></a>
+            <a target="_blank" href="https://www.instagram.com/chidozie.chidubem?fqnt=MXA1NnlxMXR0YmhhZw=="
+              aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a target="_blank" href="https://www.facebook.com/profile.php?id=61594503683711" aria-label="Facebook"><i
+                class="fa-brands fa-facebook"></i></a>
+
+            <a target="_blank" href="https://t.me/TonyJunior224" aria-label="Telegramx"><i
+                class="fa-brands fa-telegram"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h5>Navigation</h5>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h5>Services</h5>
+          <ul>
+            <li><a href="index.html#services">Website Design</a></li>
+            <li><a href="index.html#services">Frontend Development</a></li>
+            <li><a href="index.html#services">E-commerce</a></li>
+            <li><a href="index.html#services">Website Redesign</a></li>
+            <li><a href="index.html#services">Interactive Experiences</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h5>Contact</h5>
+          <ul class="footer-contact">
+            <li><i class="fa-brands fa-whatsapp"></i> <a href="contact.html">WhatsApp</a></li>
+            <li><i class="fa-solid fa-envelope"></i> <a href="contact.html">Email</a></li>
+            <li><i class="fa-solid fa-location-dot"></i> <span>Remote — Worldwide</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 VELTRIX STUDIO. All rights reserved.</p>
+        <a href="#" class="back-to-top">
+          <span>Back to Top</span>
+          <i class="fa-solid fa-arrow-up"></i>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/animations.js"></script>
+</body>
+
+</html>

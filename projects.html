@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Projects by VELTRIX STUDIO — A portfolio of digital experiences including technology, restaurant, e-commerce, and marketplace websites.">
+  <title>Projects — VELTRIX STUDIO</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@500;600;700;800&family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+  <div class="loader">
+    <div class="loader-monogram">
+      <svg viewBox="0 0 64 64" fill="none">
+        <path d="M12 14 L32 52 L52 14" stroke="#e8eaed" stroke-width="3" stroke-linecap="square" stroke-linejoin="miter"/>
+      </svg>
+    </div>
+    <div class="loader-text">Veltrix Studio</div>
+  </div>
+
+  <div class="scroll-progress"></div>
+  <div class="noise-overlay"></div>
+
+  <!-- Navigation -->
+  <nav class="nav">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo" aria-label="Veltrix Studio Home">
+        <span class="monogram">
+          <svg viewBox="0 0 64 64" fill="none">
+            <path d="M12 14 L32 52 L52 14" stroke="#e8eaed" stroke-width="4" stroke-linecap="square" stroke-linejoin="miter"/>
+          </svg>
+        </span>
+        <span class="brand-name">VELTRIX<span>&nbsp;STUDIO</span></span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="about.html" class="nav-link">About</a></li>
+        <li><a href="projects.html" class="nav-link">Projects</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+      <a href="contact.html" class="nav-cta">
+        <span>Start a Project</span>
+        <i class="fa-solid fa-arrow-right"></i>
+      </a>
+      <button class="nav-toggle" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <div class="mobile-menu">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="projects.html" class="active">Projects</a>
+    <a href="contact.html">Contact</a>
+    <a href="contact.html" class="nav-cta-mobile">Start a Project</a>
+  </div>
+
+  <main class="page-transition">
+
+    <!-- ============ PAGE HEADER ============ -->
+    <section class="page-header">
+      <div class="hero-bg">
+        <div class="grid-pattern"></div>
+        <div class="glow glow-blue" style="top:10%;right:-5%"></div>
+      </div>
+      <div class="container">
+        <div class="page-header-inner">
+          <span class="eyebrow hero-anim hero-anim-1">Portfolio</span>
+          <h1 class="hero-anim hero-anim-2">Selected<br>digital work.</h1>
+          <p class="hero-anim hero-anim-3">
+            A showcase of projects crafted with intention — each one a complete
+            digital product, from concept and design to build and launch.
+          </p>
+          <div class="breadcrumb hero-anim hero-anim-4">
+            <a href="index.html">Home</a>
+            <span class="sep">/</span>
+            <span>Projects</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PORTFOLIO ============ -->
+    <section class="section">
+      <div class="container">
+
+        <!-- Filters -->
+        <div class="projects-filters reveal">
+          <button class="filter-btn active" data-filter="all">All Projects</button>
+          <button class="filter-btn" data-filter="business">Business</button>
+          <button class="filter-btn" data-filter="ecommerce">E-commerce</button>
+          <button class="filter-btn" data-filter="restaurants">Restaurants</button>
+          <button class="filter-btn" data-filter="technology">Technology</button>
+        </div>
+
+        <!-- Portfolio grid -->
+        <div class="portfolio-grid">
+
+          <!-- NOVA TECH -->
+          <div class="portfolio-item reveal" data-category="technology">
+            <div class="portfolio-visual">
+              <img src="https://images.pexels.com/photos/326514/pexels-photo-326514.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
+                   alt="Nova Tech website preview">
+              <span class="category-badge">Technology</span>
+              <span class="placeholder-badge">Preview</span>
+              <div class="overlay">
+                <div class="overlay-content">
+                  <a href="https://nova-tech-e-commerce-8oc4.bolt.host" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live</a>
+                  <a href="#" data-project="nova-tech" onclick="return false"><i class="fa-solid fa-eye"></i> Details</a>
+                </div>
+              </div>
+            </div>
+            <div class="portfolio-body">
+              <h3>NOVA TECH</h3>
+              <p class="desc">A modern technology-focused website built to communicate innovation, technical expertise, and product capability through clean structure and motion.</p>
+              <div class="portfolio-features">
+                <span class="feature-pill">Responsive Layout</span>
+                <span class="feature-pill">Product Showcase</span>
+                <span class="feature-pill">Animated Diagrams</span>
+              </div>
+              <div class="tech-row">
+                <span class="tech-tag">HTML5</span>
+                <span class="tech-tag">CSS3</span>
+                <span class="tech-tag">JavaScript</span>
+                <span class="tech-tag">Tailwind CSS</span>
+              </div>
+              <div class="portfolio-actions">
+                <a href="https://nova-tech-e-commerce-8oc4.bolt.host" class="btn btn-primary" target="_blank" rel="noopener noreferrer">
+                  <span>View Live</span>
+                  <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </a>
+                <button class="btn btn-outline" data-project="nova-tech">
+                  <span>View Details</span>
+                  <i class="fa-solid fa-eye"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- GOLDEN SPOON -->
+          <div class="portfolio-item reveal reveal-delay-1" data-category="restaurants">
+            <div class="portfolio-visual">
+              <img src="https://images.pexels.com/photos/34723813/pexels-photo-34723813.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
+                   alt="Golden Spoon restaurant website preview">
+              <span class="category-badge">Restaurant</span>
+              <span class="placeholder-badge">Preview</span>
+              <div class="overlay">
+                <div class="overlay-content">
+                  <a href="https://golden-spoon.bolt.host" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live</a>
+                  <a href="#" data-project="golden-spoon" onclick="return false"><i class="fa-solid fa-eye"></i> Details</a>
+                </div>
+              </div>
+            </div>
+            <div class="portfolio-body">
+              <h3>GOLDEN SPOON</h3>
+              <p class="desc">A sophisticated restaurant website conveying culinary elegance — atmospheric visuals, an intuitive menu, and a seamless reservation flow.</p>
+              <div class="portfolio-features">
+                <span class="feature-pill">Menu Presentation</span>
+                <span class="feature-pill">Reservation UI</span>
+                <span class="feature-pill">Ambiance Gallery</span>
+              </div>
+              <div class="tech-row">
+                <span class="tech-tag">HTML5</span>
+                <span class="tech-tag">CSS3</span>
+                <span class="tech-tag">JavaScript</span>
+              </div>
+              <div class="portfolio-actions">
+                <a href="https://golden-spoon.bolt.host" class="btn btn-primary" target="_blank" rel="noopener noreferrer">
+                  <span>View Live</span>
+                  <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </a>
+                <button class="btn btn-outline" data-project="golden-spoon">
+                  <span>View Details</span>
+                  <i class="fa-solid fa-eye"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- JECE STORE -->
+          <div class="portfolio-item reveal" data-category="ecommerce">
+            <div class="portfolio-visual">
+              <img src="https://images.pexels.com/photos/12901704/pexels-photo-12901704.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
+                   alt="Jece Store e-commerce website preview">
+              <span class="category-badge">E-commerce</span>
+              <span class="placeholder-badge">Preview</span>
+              <div class="overlay">
+                <div class="overlay-content">
+                  <a href="https://jece-store.netlify.app" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live</a>
+                  <a href="#" data-project="jece-store" onclick="return false"><i class="fa-solid fa-eye"></i> Details</a>
+                </div>
+              </div>
+            </div>
+            <div class="portfolio-body">
+              <h3>JECE STORE</h3>
+              <p class="desc">An online accessories shopping experience built for conversion — product photography meets a clean, navigable layout that makes browsing effortless.</p>
+              <div class="portfolio-features">
+                <span class="feature-pill">Product Catalog</span>
+                <span class="feature-pill">Cart Interface</span>
+                <span class="feature-pill">Checkout Flow</span>
+              </div>
+              <div class="tech-row">
+                <span class="tech-tag">HTML5</span>
+                <span class="tech-tag">CSS3</span>
+                <span class="tech-tag">JavaScript</span>
+                <span class="tech-tag">Supabase</span>
+              </div>
+              <div class="portfolio-actions">
+                <a href="https://jece-store.netlify.app" class="btn btn-primary" target="_blank" rel="noopener noreferrer">
+                  <span>View Live</span>
+                  <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </a>
+                <button class="btn btn-outline" data-project="jece-store">
+                  <span>View Details</span>
+                  <i class="fa-solid fa-eye"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- EVEREST-COMPUTERS -->
+          <div class="portfolio-item reveal reveal-delay-1" data-category="ecommerce">
+            <div class="portfolio-visual">
+              <img src="https://images.pexels.com/photos/356056/pexels-photo-356056.jpeg?auto=compress&cs=tinysrgb&h=650&w=940"
+                   alt="Everest-Computers online store website preview">
+              <span class="category-badge">E-commerce</span>
+              <span class="placeholder-badge">Preview</span>
+              <div class="overlay">
+                <div class="overlay-content">
+                  <a href="https://everest-computers-e-jaaj.bolt.host/" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-arrow-up-right-from-square"></i> Live</a>
+                  <a href="#" data-project="everest-computers" onclick="return false"><i class="fa-solid fa-eye"></i> Details</a>
+                </div>
+              </div>
+            </div>
+            <div class="portfolio-body">
+              <h3>EVEREST-COMPUTERS</h3>
+              <p class="desc">A modern electronics store for laptops, phones, PlayStation products, and other digital accessories — designed for fast browsing and easy purchasing.</p>
+              <div class="portfolio-features">
+                <span class="feature-pill">Product Catalog</span>
+                <span class="feature-pill">Category Browsing</span>
+                <span class="feature-pill">Shopping Experience</span>
+              </div>
+              <div class="tech-row">
+                <span class="tech-tag">HTML5</span>
+                <span class="tech-tag">CSS3</span>
+                <span class="tech-tag">JavaScript</span>
+                <span class="tech-tag">Tailwind CSS</span>
+              </div>
+              <div class="portfolio-actions">
+                <a href="https://everest-computers-e-jaaj.bolt.host/" class="btn btn-primary" target="_blank" rel="noopener noreferrer">
+                  <span>View Live</span>
+                  <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                </a>
+                <button class="btn btn-outline" data-project="everest-computers">
+                  <span>View Details</span>
+                  <i class="fa-solid fa-eye"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CTA ============ -->
+    <section class="cta-section bg-charcoal">
+      <div class="grid-pattern"></div>
+      <div class="glow glow-blue" style="top:30%;left:50%;transform:translateX(-50%)"></div>
+      <div class="container">
+        <div class="cta-inner reveal">
+          <span class="eyebrow center">Your Project Next</span>
+          <h2>Like what you see?<br>Let's build yours.</h2>
+          <p>Every project here started with a conversation. Yours could be next.</p>
+          <div class="cta-actions">
+            <a href="contact.html" class="btn btn-primary btn-lg">
+              <span>Start a Project</span>
+              <i class="fa-solid fa-arrow-right"></i>
+            </a>
+            <a href="about.html" class="btn btn-outline btn-lg">
+              <span>About the Studio</span>
+              <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ PROJECT MODAL ============ -->
+  <div class="modal-overlay">
+    <div class="modal modal-content">
+      <!-- Content injected by projects.js -->
+    </div>
+  </div>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="nav-logo">
+            <span class="monogram">
+              <svg viewBox="0 0 64 64" fill="none">
+                <path d="M12 14 L32 52 L52 14" stroke="#e8eaed" stroke-width="4" stroke-linecap="square" stroke-linejoin="miter"/>
+              </svg>
+            </span>
+            <span class="brand-name">VELTRIX<span>&nbsp;STUDIO</span></span>
+          </a>
+          <p>A digital craft studio designing and building exceptional web experiences — from ambitious ideas to polished products.</p>
+          <div class="footer-social">
+     <a target="_blank" href="https://www.linkedin.com/in/chidubem-u-52049644b" aria-label="LinkedIn"><i
+                class="fa-brands fa-linkedin"></i></a>
+            <a target="_blank" href="https://www.instagram.com/chidozie.chidubem?fqnt=MXA1NnlxMXR0YmhhZw=="
+              aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a target="_blank" href="https://www.facebook.com/profile.php?id=61594503683711" aria-label="Facebook"><i
+                class="fa-brands fa-facebook"></i></a>
+
+            <a target="_blank" href="https://t.me/TonyJunior224" aria-label="Telegramx"><i
+                class="fa-brands fa-telegram"></i>
+            </a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h5>Navigation</h5>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Services</h5>
+          <ul>
+            <li><a href="index.html">Website Design</a></li>
+            <li><a href="index.html">Frontend Development</a></li>
+            <li><a href="index.html">E-commerce</a></li>
+            <li><a href="index.html">Website Redesign</a></li>
+            <li><a href="index.html">Interactive Experiences</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Contact</h5>
+          <ul class="footer-contact">
+            <li><i class="fa-brands fa-whatsapp"></i> <a href="contact.html">WhatsApp</a></li>
+            <li><i class="fa-solid fa-envelope"></i> <a href="contact.html">Email</a></li>
+            <li><i class="fa-solid fa-location-dot"></i> <span>Remote — Worldwide</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 VELTRIX STUDIO. All rights reserved.</p>
+        <a href="#" class="back-to-top">
+          <span>Back to Top</span>
+          <i class="fa-solid fa-arrow-up"></i>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/projects.js"></script>
+</body>
+</html>
